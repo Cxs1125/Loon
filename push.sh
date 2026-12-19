@@ -7,7 +7,7 @@
 #   ./push.sh --check         # 只检查 token 有没有设置（不打印值）
 #
 # 前提：Settings → Environment Variables 里创建 GITHUB_TOKEN
-#       （GitHub Personal Access Token，权限至少 repo；Fine-grained 选 Cxs1125/Qx 的 Contents: Read and write）
+#       （GitHub Personal Access Token；Fine-grained 选 All repositories 即可对所有仓库生效）
 set -e
 cd "$(dirname "$0")"
 
@@ -24,7 +24,7 @@ fi
 
 TARGET="${1:-origin}"
 BRANCH="${2:-main}"
-REMOTE="$(git remote get-url "$TARGET" 2>/dev/null || echo "https://github.com/Cxs1125/Qx.git")"
+REMOTE="$(git remote get-url "$TARGET" 2>/dev/null || { echo "当前目录不是 git 仓库或没有 $TARGET remote" >&2; exit 1; })"
 URL_NO_SCHEME="${REMOTE#https://}"
 URL_NO_SCHEME="${URL_NO_SCHEME#http://}"
 HOST="${URL_NO_SCHEME#*/github.com/}"
