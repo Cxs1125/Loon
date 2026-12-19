@@ -1,0 +1,10 @@
+#!name = 蔚来 签到与惊喜商城
+#!author = TG@ios929
+#!update = 2026-12-14
+
+[Script]
+http-request ^https:\/\/gateway-front-external\.nio\.com\/moat\/2001244\/n\/c\/csd-config\/config script-path=https://raw.githubusercontent.com/Cxs1125/Loon/refs/heads/main/NIO.js, requires-body=false, tag=蔚来 签到与惊喜商城
+http-request ^https:\/\/app\.nio\.com\/n\/c\/award\/v2\/checkin script-path=https://raw.githubusercontent.com/Cxs1125/Loon/refs/heads/main/NIO.js, requires-body=false, tag=蔚来 签到与惊喜商城
+
+[MitM]
+hostname = app.nio.com, gateway-front-external.nio.com

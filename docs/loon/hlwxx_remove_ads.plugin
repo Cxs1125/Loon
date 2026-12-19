@@ -1,0 +1,25 @@
+#!name = 黑料不打烊净化
+#!author = Cxs1125
+#!update = 2026-10-02
+
+[Rewrite]
+^https?:\/\/(?:www\.)?(?:heiliao|hlwxx|hlcx\d*)\.com\/(?!static\/|favicon|api\/|index\/statistics|uploads\/) request-header
+^https?:\/\/(?:www\.)?97baoliao\.com\/(?!usr\/|storage\/|api\/|favicon\.ico) request-header
+^https?:\/\/(?:www\.)?97baoliao\.com\/storage\/static\/popup-feed\.json(?:\?.*)?$ reject-dict
+^https?:\/\/(?:www\.)?97baoliao\.com\/usr\/plugins\/AiSuite\/assets\/js\/adfloat\.js(?:\?.*)?$ reject
+^https?:\/\/(?:www\.)?97baoliao\.com\/usr\/themes\/Mirages\/js\/7\.10\.0\/bottom_ad_poll\.js(?:\?.*)?$ reject
+^https?:\/\/stats\.kwvprfcr\.xyz reject
+^https?:\/\/mc\.yandex\.ru reject
+^https?:\/\/api1\.cghhqca\.cc\/api\/eventTracking reject-dict
+^https?:\/\/api\.shuifeng\.cc\/api\/eventTracking reject-dict
+^https?:\/\/ads\.zyudkkup\.com\/api\/eventTracking reject-dict
+^https?:\/\/static\.cloudflareinsights\.com\/beacon reject
+^https?:\/\/(?:www\.)?googletagmanager\.com\/(?:gtag\/js|gtm\.js)(?:\?.*)?$ reject
+^https?:\/\/(?:www\.)?google-analytics\.com\/ reject
+
+[Script]
+http-response ^https?:\/\/(?:www\.)?(?:heiliao|hlwxx|hlcx\d*)\.com\/(?!static\/|favicon|api\/|index\/statistics|uploads\/) script-path=https://raw.githubusercontent.com/Cxs1125/Loon/refs/heads/main/hlwxx_remove_ads.js, requires-body=true, tag=黑料不打烊净化
+http-response ^https?:\/\/(?:www\.)?97baoliao\.com\/(?!usr\/|storage\/|api\/|favicon\.ico) script-path=https://raw.githubusercontent.com/Cxs1125/Loon/refs/heads/main/hlwxx_remove_ads.js, requires-body=true, tag=黑料不打烊净化
+
+[MitM]
+hostname = *heiliao*, *hlwxx*, *hlcx*, *97baoliao*, stats.kwvprfcr.xyz, mc.yandex.ru, api1.cghhqca.cc, api.shuifeng.cc, ads.zyudkkup.com, static.cloudflareinsights.com, *.googletagmanager.com, *.google-analytics.com
