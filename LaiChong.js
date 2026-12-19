@@ -1,7 +1,7 @@
 //2026/12/15  03:12
 /*
 @Name：莱充每日签到与视频分享任务
-@Author：TG@Cxs1125
+@Author：TG@ios929
 [rewrite_local]
 ^https:\/\/saas\.laichon\.com\/api\/app\/.* url script-request-header https://raw.githubusercontent.com/Cxs1125/Qx/refs/heads/main/LaiChong.js
 

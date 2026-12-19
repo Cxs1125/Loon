@@ -1,7 +1,7 @@
 //2026/12/19
 /*
 @Name：拼多多打卡（自动获取 CK）
-@Author：TG@Cxs1125
+@Author：TG@ios929
 @Version：1.0.0
 [rewrite_local]
 ^https:\/\/m\.pinduoduo\.net\/ url script-request-header https://raw.githubusercontent.com/Cxs1125/Qx/refs/heads/main/pdddk.js?v=1.0.0

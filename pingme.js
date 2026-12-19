@@ -1,7 +1,7 @@
 //2026/12/17  15:55
 /*
 @Name：PingMe 每日签到与视频奖励
-@Author：TG@Cxs1125
+@Author：TG@ios929
 [rewrite_local]
 ^https:\/\/api\.pingmeapp\.net\/app\/(queryBalanceAndBonus|getProfile|getInviteCode|queryInviteInfo) url script-request-header https://raw.githubusercontent.com/Cxs1125/Qx/refs/heads/main/pingme.js
 ^https:\/\/api\.pingmeapp\.net\/app\/getInviteCode url script-response-body https://raw.githubusercontent.com/Cxs1125/Qx/refs/heads/main/pingme.js

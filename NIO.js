@@ -1,7 +1,7 @@
 //2026/12/14  13:36
 /*
 @Name：蔚来签到与惊喜商城
-@Author：TG@Cxs1125
+@Author：TG@ios929
 [rewrite_local]
 ^https:\/\/gateway-front-external\.nio\.com\/moat\/2001244\/n\/c\/csd-config\/config url script-request-header https://raw.githubusercontent.com/Cxs1125/Qx/refs/heads/main/NIO.js
 ^https:\/\/app\.nio\.com\/n\/c\/award\/v2\/checkin url script-request-header https://raw.githubusercontent.com/Cxs1125/Qx/refs/heads/main/NIO.js

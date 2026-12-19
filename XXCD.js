@@ -1,7 +1,7 @@
 //2026/12/16 14:36
 /*
 @Name：星星充电签到与任务
-@Author：TG@Cxs1125
+@Author：TG@ios929
 [rewrite_local]
 ^https:\/\/gateway\.(sccncdn\.com|starcharge\.com)\/apph5\/.* url script-request-header https://raw.githubusercontent.com/Cxs1125/Qx/refs/heads/main/XXCD.js
 

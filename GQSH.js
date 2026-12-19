@@ -1,7 +1,7 @@
 //2026/12/17  23:38
 /*
 @Name：锅圈食汇
-@Author：TG@Cxs1125
+@Author：TG@ios929
 [rewrite_local]
 ^https:\/\/apigw\.zzgqsh\.com\/mapp\/req\/customer\.(signInList|taskGroup) url script-request-header https://raw.githubusercontent.com/Cxs1125/Qx/refs/heads/main/GQSH.js
 

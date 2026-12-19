@@ -1,7 +1,7 @@
 //2026/12/17  00:11
 /*
 @Name：芜优停车签到与积分任务（自动获取 CK）
-@Author：TG@Cxs1125
+@Author：TG@ios929
 [rewrite_local]
 ^https:\/\/parking\.whcsbc\.com\/app\/api\/objs\/ url script-request-header https://raw.githubusercontent.com/Cxs1125/Qx/refs/heads/main/wytc.js
 ^https:\/\/parking\.whcsbc\.com\/app\/api\/objs\/.*(?:[Ll]ogin|thirdLogin).* url script-response-body https://raw.githubusercontent.com/Cxs1125/Qx/refs/heads/main/wytc.js

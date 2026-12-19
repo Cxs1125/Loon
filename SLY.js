@@ -1,7 +1,7 @@
 //2025/07/04  14:17
 /*
 @Name：随乐游公众号
-@Author：TG@Cxs1125
+@Author：TG@ios929
 [rewrite_local]
 ^https:\/\/m\.suileyoo\.com\/api\/user\/profile url script-request-header https://raw.githubusercontent.com/Cxs1125/Qx/refs/heads/main/SLY.js
 

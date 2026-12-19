@@ -1,7 +1,7 @@
 //2026/12/17  23:32
 /*
 @Name：老娘舅中式快餐签到（自动获取CK）
-@Author：TG@Cxs1125
+@Author：TG@ios929
 [rewrite_local]
 ^https?:\/\/(?:webapi|qmwebapi)\.qmai\.cn\/web\/.* url script-request-header https://raw.githubusercontent.com/Cxs1125/Qx/refs/heads/main/laoniangjiu.js
 ^https?:\/\/(?:webapi|qmwebapi)\.qmai\.cn\/web\/account-center\/oauth\/mini-app-login url script-response-body https://raw.githubusercontent.com/Cxs1125/Qx/refs/heads/main/laoniangjiu.js
