@@ -2,13 +2,13 @@
 
 /*
 @Name：NS论坛签到
-@Author：YOUR_NICKNAME
+@Author：Cxs1125
 1️⃣使用方法：点击个人头像进入信息页面获取
 [rewrite_local]
-^https:\/\/www\.nodeseek\.com\/api\/account\/getInfo\/\d+\?readme=1$ url script-request-header https://raw.githubusercontent.com/YOUR_GITHUB/Qx/refs/heads/main/Nodeseek_NsCheckin.js
+^https:\/\/www\.nodeseek\.com\/api\/account\/getInfo\/\d+\?readme=1$ url script-request-header https://raw.githubusercontent.com/Cxs1125/Qx/refs/heads/main/Nodeseek_NsCheckin.js
 
 [task_local]
-1 0 * * * https://raw.githubusercontent.com/YOUR_GITHUB/Qx/refs/heads/main/Nodeseek_NsCheckin.js, tag=NS🍗签到, img-url=https://raw.githubusercontent.com/YOUR_GITHUB/Qx/main/docs/whale.png, enabled=true
+1 0 * * * https://raw.githubusercontent.com/Cxs1125/Qx/refs/heads/main/Nodeseek_NsCheckin.js, tag=NS🍗签到, img-url=https://raw.githubusercontent.com/Cxs1125/Qx/main/docs/whale.png, enabled=true
 [MITM]
 hostname = www.nodeseek.com
 

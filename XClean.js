@@ -1,5 +1,5 @@
 /*! XClean 1.3.0 · Quantumult X · XClean.js
-@Author：TG@YOUR_TELEGRAM
+@Author：TG@Cxs1125
 Original X web rules: fmz200, local adaptations.
 KeepXClean shared engine 0.10.1 (ffa7695), adapted for iOS.
 

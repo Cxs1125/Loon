@@ -1,12 +1,12 @@
 //2026/07/06
 /*
 @Name：洪泽论坛 每日签到（多账号）
-@Author：YOUR_NICKNAME
+@Author：Cxs1125
 [rewrite_local]
-^https:\/\/app\.hongze\.net\/mag\/user\/v1\/User\/getUserInfo url script-request-header https://raw.githubusercontent.com/YOUR_GITHUB/Qx/refs/heads/main/hongze.js
+^https:\/\/app\.hongze\.net\/mag\/user\/v1\/User\/getUserInfo url script-request-header https://raw.githubusercontent.com/Cxs1125/Qx/refs/heads/main/hongze.js
 
 [task_local]
-8 1 * * * https://raw.githubusercontent.com/YOUR_GITHUB/Qx/refs/heads/main/hongze.js, tag=洪泽论坛签到, enabled=true
+8 1 * * * https://raw.githubusercontent.com/Cxs1125/Qx/refs/heads/main/hongze.js, tag=洪泽论坛签到, enabled=true
 
 [MITM]
 hostname = app.hongze.net

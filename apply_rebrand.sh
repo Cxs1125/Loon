@@ -1,8 +1,8 @@
 #!/bin/sh
 # 本地已生成的仓库 /var/minis/workspace/Qx 内的占位符一键替换：
-#   YOUR_GITHUB    -> 你的 GitHub 用户名（用于 github.com/<用户>/Qx、raw.githubusercontent.com/<用户>/Qx、<用户>.github.io/Qx、作者署名）
-#   YOUR_NICKNAME  -> 你想显示的中文/英文昵称（README 标题、脚本 @Author 注释）
-#   YOUR_TELEGRAM  -> 你的 Telegram 用户名（不带 @，可留空则只保留昵称）
+#   Cxs1125    -> 你的 GitHub 用户名（用于 github.com/<用户>/Qx、raw.githubusercontent.com/<用户>/Qx、<用户>.github.io/Qx、作者署名）
+#   Cxs1125  -> 你想显示的中文/英文昵称（README 标题、脚本 @Author 注释）
+#   Cxs1125  -> 你的 Telegram 用户名（不带 @，可留空则只保留昵称）
 #
 # 用法（在仓库根目录执行）：
 #   ./apply_rebrand.sh <github用户名> [昵称] [telegram用户名]
@@ -30,7 +30,7 @@ try:
     s = open(p, encoding="utf-8").read()
 except (UnicodeDecodeError, IsADirectoryError):
     sys.exit(0)
-n = s.replace("YOUR_GITHUB", gh).replace("YOUR_NICKNAME", nick).replace("YOUR_TELEGRAM", tg)
+n = s.replace("Cxs1125", gh).replace("Cxs1125", nick).replace("Cxs1125", tg)
 if n != s:
     open(p, "w", encoding="utf-8").write(n)
     print("updated", p)

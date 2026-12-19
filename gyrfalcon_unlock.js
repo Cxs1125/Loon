@@ -1,10 +1,10 @@
 /*
 //2026/04/17
 @Name：GyrfalconVPN 解锁全部 VIP 节点
-@Author：YOUR_NICKNAME
+@Author：Cxs1125
 
 [rewrite_local]
-^https://www\.hillnohouse\.com/freev/free_city url script-response-body https://raw.githubusercontent.com/YOUR_GITHUB/Qx/refs/heads/main/gyrfalcon_unlock.js
+^https://www\.hillnohouse\.com/freev/free_city url script-response-body https://raw.githubusercontent.com/Cxs1125/Qx/refs/heads/main/gyrfalcon_unlock.js
 
 
 [MITM]

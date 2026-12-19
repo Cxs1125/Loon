@@ -1,12 +1,12 @@
 //2026/12/16 14:36
 /*
 @Name：星星充电签到与任务
-@Author：TG@YOUR_TELEGRAM
+@Author：TG@Cxs1125
 [rewrite_local]
-^https:\/\/gateway\.(sccncdn\.com|starcharge\.com)\/apph5\/.* url script-request-header https://raw.githubusercontent.com/YOUR_GITHUB/Qx/refs/heads/main/XXCD.js
+^https:\/\/gateway\.(sccncdn\.com|starcharge\.com)\/apph5\/.* url script-request-header https://raw.githubusercontent.com/Cxs1125/Qx/refs/heads/main/XXCD.js
 
 [task_local]
-50 8 * * * https://raw.githubusercontent.com/YOUR_GITHUB/Qx/refs/heads/main/XXCD.js, tag=星星充电签到与任务, require-devices=18784FD7C73A, enabled=true
+50 8 * * * https://raw.githubusercontent.com/Cxs1125/Qx/refs/heads/main/XXCD.js, tag=星星充电签到与任务, require-devices=18784FD7C73A, enabled=true
 
 [MITM]
 hostname = gateway.starcharge.com, gateway.sccncdn.com

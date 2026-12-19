@@ -1,13 +1,13 @@
 //2026/12/17  15:55
 /*
 @Name：WeTalk 每日签到与视频奖励
-@Author：TG@YOUR_TELEGRAM
+@Author：TG@Cxs1125
 [rewrite_local]
-^https:\/\/api\.wetalkapp\.com\/app\/(queryBalanceAndBonus|getProfile|getInviteCode|queryInviteInfo) url script-request-header https://raw.githubusercontent.com/YOUR_GITHUB/Qx/refs/heads/main/wetalk.js
-^https:\/\/api\.wetalkapp\.com\/app\/getInviteCode url script-response-body https://raw.githubusercontent.com/YOUR_GITHUB/Qx/refs/heads/main/wetalk.js
+^https:\/\/api\.wetalkapp\.com\/app\/(queryBalanceAndBonus|getProfile|getInviteCode|queryInviteInfo) url script-request-header https://raw.githubusercontent.com/Cxs1125/Qx/refs/heads/main/wetalk.js
+^https:\/\/api\.wetalkapp\.com\/app\/getInviteCode url script-response-body https://raw.githubusercontent.com/Cxs1125/Qx/refs/heads/main/wetalk.js
 
 [task_local]
-55 8 * * * https://raw.githubusercontent.com/YOUR_GITHUB/Qx/refs/heads/main/wetalk.js, tag=WeTalk签到与5次视频, require-devices=18784FD7C73A, enabled=true
+55 8 * * * https://raw.githubusercontent.com/Cxs1125/Qx/refs/heads/main/wetalk.js, tag=WeTalk签到与5次视频, require-devices=18784FD7C73A, enabled=true
 
 [MITM]
 hostname = api.wetalkapp.com

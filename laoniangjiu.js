@@ -1,13 +1,13 @@
 //2026/12/17  23:32
 /*
 @Name：老娘舅中式快餐签到（自动获取CK）
-@Author：TG@YOUR_TELEGRAM
+@Author：TG@Cxs1125
 [rewrite_local]
-^https?:\/\/(?:webapi|qmwebapi)\.qmai\.cn\/web\/.* url script-request-header https://raw.githubusercontent.com/YOUR_GITHUB/Qx/refs/heads/main/laoniangjiu.js
-^https?:\/\/(?:webapi|qmwebapi)\.qmai\.cn\/web\/account-center\/oauth\/mini-app-login url script-response-body https://raw.githubusercontent.com/YOUR_GITHUB/Qx/refs/heads/main/laoniangjiu.js
+^https?:\/\/(?:webapi|qmwebapi)\.qmai\.cn\/web\/.* url script-request-header https://raw.githubusercontent.com/Cxs1125/Qx/refs/heads/main/laoniangjiu.js
+^https?:\/\/(?:webapi|qmwebapi)\.qmai\.cn\/web\/account-center\/oauth\/mini-app-login url script-response-body https://raw.githubusercontent.com/Cxs1125/Qx/refs/heads/main/laoniangjiu.js
 
 [task_local]
-10 0,2,4,6,8,10,12,14,16,18,20,22 * * * https://raw.githubusercontent.com/YOUR_GITHUB/Qx/refs/heads/main/laoniangjiu.js, tag=老娘舅中式快餐签到, require-devices=18784FD7C73A, enabled=true
+10 0,2,4,6,8,10,12,14,16,18,20,22 * * * https://raw.githubusercontent.com/Cxs1125/Qx/refs/heads/main/laoniangjiu.js, tag=老娘舅中式快餐签到, require-devices=18784FD7C73A, enabled=true
 
 [MITM]
 hostname = webapi.qmai.cn, qmwebapi.qmai.cn

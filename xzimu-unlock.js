@@ -1,6 +1,6 @@
 /*
  * X字幕 (xzimu) 无限翻译次数
- * By TG@YOUR_TELEGRAM
+ * By TG@Cxs1125
  *
  */
 

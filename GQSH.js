@@ -1,12 +1,12 @@
 //2026/12/17  23:38
 /*
 @Name：锅圈食汇
-@Author：TG@YOUR_TELEGRAM
+@Author：TG@Cxs1125
 [rewrite_local]
-^https:\/\/apigw\.zzgqsh\.com\/mapp\/req\/customer\.(signInList|taskGroup) url script-request-header https://raw.githubusercontent.com/YOUR_GITHUB/Qx/refs/heads/main/GQSH.js
+^https:\/\/apigw\.zzgqsh\.com\/mapp\/req\/customer\.(signInList|taskGroup) url script-request-header https://raw.githubusercontent.com/Cxs1125/Qx/refs/heads/main/GQSH.js
 
 [task_local]
-20 8 * * * https://raw.githubusercontent.com/YOUR_GITHUB/Qx/refs/heads/main/GQSH.js, tag=锅圈签到与积分任务, enabled=true
+20 8 * * * https://raw.githubusercontent.com/Cxs1125/Qx/refs/heads/main/GQSH.js, tag=锅圈签到与积分任务, enabled=true
 
 [MITM]
 hostname = apigw.zzgqsh.com

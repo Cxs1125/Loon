@@ -1,12 +1,12 @@
 //2025/07/26  22:55
 /*
 @Name：老百姓大药房小程序
-@Author：YOUR_NICKNAME
+@Author：Cxs1125
 [rewrite_local]
-^https:\/\/mall\.lbxcn\.com\/mall\/scc-point-member\/crm-api\/bonus\/sign-in url script-request-body https://raw.githubusercontent.com/YOUR_GITHUB/Qx/refs/heads/main/LKXDYF.js
+^https:\/\/mall\.lbxcn\.com\/mall\/scc-point-member\/crm-api\/bonus\/sign-in url script-request-body https://raw.githubusercontent.com/Cxs1125/Qx/refs/heads/main/LKXDYF.js
 
 [task_local]
-1 0 * * * https://raw.githubusercontent.com/YOUR_GITHUB/Qx/refs/heads/main/LKXDYF.js, tag=老百姓大药房签到, enabled=true
+1 0 * * * https://raw.githubusercontent.com/Cxs1125/Qx/refs/heads/main/LKXDYF.js, tag=老百姓大药房签到, enabled=true
 
 [MITM]
 hostname = mall.lbxcn.com
