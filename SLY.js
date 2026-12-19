@@ -1,12 +1,12 @@
 //2025/07/04  14:17
 /*
 @Name：随乐游公众号
-@Author：TG@ZenMoFiShi
+@Author：TG@YOUR_TELEGRAM
 [rewrite_local]
-^https:\/\/m\.suileyoo\.com\/api\/user\/profile url script-request-header https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/SLY.js
+^https:\/\/m\.suileyoo\.com\/api\/user\/profile url script-request-header https://raw.githubusercontent.com/YOUR_GITHUB/Qx/refs/heads/main/SLY.js
 
 [task_local]
-1 0 * * * https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/SLY.js, tag=随乐游, enabled=true
+1 0 * * * https://raw.githubusercontent.com/YOUR_GITHUB/Qx/refs/heads/main/SLY.js, tag=随乐游, enabled=true
 
 [MITM]
 hostname = m.suileyoo.com

@@ -1,13 +1,13 @@
 //2026/12/17  15:55
 /*
 @Name：PingMe 每日签到与视频奖励
-@Author：TG@ZenMoFiShi
+@Author：TG@YOUR_TELEGRAM
 [rewrite_local]
-^https:\/\/api\.pingmeapp\.net\/app\/(queryBalanceAndBonus|getProfile|getInviteCode|queryInviteInfo) url script-request-header https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/pingme.js
-^https:\/\/api\.pingmeapp\.net\/app\/getInviteCode url script-response-body https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/pingme.js
+^https:\/\/api\.pingmeapp\.net\/app\/(queryBalanceAndBonus|getProfile|getInviteCode|queryInviteInfo) url script-request-header https://raw.githubusercontent.com/YOUR_GITHUB/Qx/refs/heads/main/pingme.js
+^https:\/\/api\.pingmeapp\.net\/app\/getInviteCode url script-response-body https://raw.githubusercontent.com/YOUR_GITHUB/Qx/refs/heads/main/pingme.js
 
 [task_local]
-25 8 * * * https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/pingme.js, tag=PingMe签到与5次视频, require-devices=18784FD7C73A, enabled=true
+25 8 * * * https://raw.githubusercontent.com/YOUR_GITHUB/Qx/refs/heads/main/pingme.js, tag=PingMe签到与5次视频, require-devices=18784FD7C73A, enabled=true
 
 [MITM]
 hostname = api.pingmeapp.net
