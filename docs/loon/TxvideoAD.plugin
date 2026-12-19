@@ -8,11 +8,11 @@ HOST,iacc.stgw.qq.com,REJECT
 HOST,tacc.video.qq.com,REJECT
 
 [Script]
-http-request ^https?:\/\/i\.video\.qq\.com\/(?:\?.*)?$ script-path=https://raw.githubusercontent.com/Cxs1125/Loon/refs/heads/main/Txvideoad.js, requires-body=true, tag=腾讯视频净化
-http-response ^https?:\/\/i\.video\.qq\.com\/(?:\?.*)?$ script-path=https://raw.githubusercontent.com/Cxs1125/Loon/refs/heads/main/Txvideoad.js, requires-body=true, tag=腾讯视频净化
-http-response ^https?:\/\/iacc\.qq\.com\/(?:\?.*)?$ script-path=https://raw.githubusercontent.com/Cxs1125/Loon/refs/heads/main/Txvideoad.js, requires-body=true, tag=腾讯视频净化
-http-response ^https?:\/\/config\.ab\.qq\.com\/tab\/GetTabRemoteConfig(?:\?.*)?$ script-path=https://raw.githubusercontent.com/Cxs1125/Loon/refs/heads/main/Txvideoad.js, requires-body=true, tag=腾讯视频净化
-http-response ^https:\/\/rdelivery\.qq\.com\/v1\/sdkconfig\/get(?:\?.*)?$ script-path=https://raw.githubusercontent.com/Cxs1125/Loon/refs/heads/main/Txvideoad.js, requires-body=true, tag=腾讯视频净化
+http-request ^https?:\/\/i\.video\.qq\.com\/(?:\?.*)?$ script-path=https://raw.githubusercontent.com/Cxs1125/Loon/refs/heads/main/Txvideoad.js, requires-body=true, binary-body-mode=true, tag=腾讯视频净化
+http-response ^https?:\/\/i\.video\.qq\.com\/(?:\?.*)?$ script-path=https://raw.githubusercontent.com/Cxs1125/Loon/refs/heads/main/Txvideoad.js, requires-body=true, binary-body-mode=true, tag=腾讯视频净化
+http-response ^https?:\/\/iacc\.qq\.com\/(?:\?.*)?$ script-path=https://raw.githubusercontent.com/Cxs1125/Loon/refs/heads/main/Txvideoad.js, requires-body=true, binary-body-mode=true, tag=腾讯视频净化
+http-response ^https?:\/\/config\.ab\.qq\.com\/tab\/GetTabRemoteConfig(?:\?.*)?$ script-path=https://raw.githubusercontent.com/Cxs1125/Loon/refs/heads/main/Txvideoad.js, requires-body=true, binary-body-mode=true, tag=腾讯视频净化
+http-response ^https:\/\/rdelivery\.qq\.com\/v1\/sdkconfig\/get(?:\?.*)?$ script-path=https://raw.githubusercontent.com/Cxs1125/Loon/refs/heads/main/Txvideoad.js, requires-body=true, binary-body-mode=true, tag=腾讯视频净化
 
 [MitM]
 hostname = i.video.qq.com, iacc.qq.com, config.ab.qq.com, rdelivery.qq.com

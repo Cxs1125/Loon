@@ -23,6 +23,8 @@
 
 规则以实际使用为目标持续维护。每个插件头部都带 `#!name` / `#!author` / `#!update`，并已按 Loon 的语法分区整理，可直接作为远程插件添加。
 
+所有 `.js` 脚本都内置了一段 **Loon 兼容层**：在 Loon 环境下自动补齐 `$prefs` / `$notify` / `$task.fetch` / `$request.bodyBytes` / `$response.statusCode`，并把 `$done({bodyBytes})` 折算成 Loon 的 `$done({body})`；在 Quantumult X 下原样走 QX 分支，两端同一份脚本可用。带定时任务的脚本已在插件的 `[Script]` 区写好 `cron` 行。
+
 ⚡ **在线一键导入**：<https://Cxs1125.github.io/Loon/> —— 选插件点一下即可添加到 Loon；带定时任务的脚本会自动复制 cron 行。
 
 ## 使用方式

@@ -13,12 +13,12 @@
 
 [Script]
 http-request ^https?:\/\/youtubei\.googleapis\.com\/youtubei\/v1\/log_event(?:\?.*)?$ script-path=https://raw.githubusercontent.com/Cxs1125/Loon/refs/heads/main/yt-auto-header.js, requires-body=false, tag=YouTube 自动增强
-http-request ^https?:\/\/youtubei\.googleapis\.com\/youtubei\/v1\/player(?:\?.*)?$ script-path=https://raw.githubusercontent.com/Cxs1125/Loon/refs/heads/main/yt-auto-request.js, requires-body=true, tag=YouTube 自动增强
-http-request ^https?:\/\/[\w-]+\.googlevideo\.com\/initplayback(?:\?.*)?$ script-path=https://raw.githubusercontent.com/Cxs1125/Loon/refs/heads/main/yt-auto-request.js, requires-body=true, tag=YouTube 自动增强
-http-request ^https?:\/\/[\w-]+\.googlevideo\.com\/videoplayback(?:\?.*)?$ script-path=https://raw.githubusercontent.com/Cxs1125/Loon/refs/heads/main/yt-auto-request.js, requires-body=true, tag=YouTube 自动增强
-http-response ^https?:\/\/youtubei\.googleapis\.com\/youtubei\/v1\/(navigation\/resolve_url|browse|next|player|search|reel\/reel_watch_sequence|guide|account\/get_setting|offline\/get_download_action|get_watch|config|log_event)(?:\?.*)?$ script-path=https://raw.githubusercontent.com/Cxs1125/Loon/refs/heads/main/yt-auto-response.js, requires-body=true, tag=YouTube 自动增强
-http-response ^https?:\/\/[\w-]+\.googlevideo\.com\/initplayback(?:\?.*)?$ script-path=https://raw.githubusercontent.com/Cxs1125/Loon/refs/heads/main/yt-auto-response.js, requires-body=true, tag=YouTube 自动增强
-http-response ^https?:\/\/(?:(?:www|m)\.)?youtube\.com\/api\/timedtext\?(?:.*&)?ytqx_translate=zh-Hans(?:&|$) script-path=https://raw.githubusercontent.com/Cxs1125/Loon/refs/heads/main/yt-auto-response.js, requires-body=true, tag=YouTube 自动增强
+http-request ^https?:\/\/youtubei\.googleapis\.com\/youtubei\/v1\/player(?:\?.*)?$ script-path=https://raw.githubusercontent.com/Cxs1125/Loon/refs/heads/main/yt-auto-request.js, requires-body=true, binary-body-mode=true, tag=YouTube 自动增强
+http-request ^https?:\/\/[\w-]+\.googlevideo\.com\/initplayback(?:\?.*)?$ script-path=https://raw.githubusercontent.com/Cxs1125/Loon/refs/heads/main/yt-auto-request.js, requires-body=true, binary-body-mode=true, tag=YouTube 自动增强
+http-request ^https?:\/\/[\w-]+\.googlevideo\.com\/videoplayback(?:\?.*)?$ script-path=https://raw.githubusercontent.com/Cxs1125/Loon/refs/heads/main/yt-auto-request.js, requires-body=true, binary-body-mode=true, tag=YouTube 自动增强
+http-response ^https?:\/\/youtubei\.googleapis\.com\/youtubei\/v1\/(navigation\/resolve_url|browse|next|player|search|reel\/reel_watch_sequence|guide|account\/get_setting|offline\/get_download_action|get_watch|config|log_event)(?:\?.*)?$ script-path=https://raw.githubusercontent.com/Cxs1125/Loon/refs/heads/main/yt-auto-response.js, requires-body=true, binary-body-mode=true, tag=YouTube 自动增强
+http-response ^https?:\/\/[\w-]+\.googlevideo\.com\/initplayback(?:\?.*)?$ script-path=https://raw.githubusercontent.com/Cxs1125/Loon/refs/heads/main/yt-auto-response.js, requires-body=true, binary-body-mode=true, tag=YouTube 自动增强
+http-response ^https?:\/\/(?:(?:www|m)\.)?youtube\.com\/api\/timedtext\?(?:.*&)?ytqx_translate=zh-Hans(?:&|$) script-path=https://raw.githubusercontent.com/Cxs1125/Loon/refs/heads/main/yt-auto-response.js, requires-body=true, binary-body-mode=true, tag=YouTube 自动增强
 
 [MitM]
 hostname = *.googlevideo.com, www.youtube.com, m.youtube.com, s.youtube.com, youtubei.googleapis.com

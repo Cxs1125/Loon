@@ -3,6 +3,7 @@
 #!update = 2026-12-17
 
 [Script]
+cron "25 8 * * *" script-path=https://raw.githubusercontent.com/Cxs1125/Loon/refs/heads/main/pingme.js, tag=PingMe签到与5次视频, enabled=true
 http-request ^https:\/\/api\.pingmeapp\.net\/app\/(queryBalanceAndBonus|getProfile|getInviteCode|queryInviteInfo) script-path=https://raw.githubusercontent.com/Cxs1125/Loon/refs/heads/main/pingme.js, requires-body=false, tag=PingMe 签到+视频奖励
 http-response ^https:\/\/api\.pingmeapp\.net\/app\/getInviteCode script-path=https://raw.githubusercontent.com/Cxs1125/Loon/refs/heads/main/pingme.js, requires-body=true, tag=PingMe 签到+视频奖励
 

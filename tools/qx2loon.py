@@ -26,6 +26,7 @@
 import os
 import re
 import sys
+import glob
 
 HEADER_FIELDS = ("name", "desc", "author", "update", "version")
 RULE_KINDS = {
@@ -121,6 +122,15 @@ def to_rewrite(parts):
     return f"{regex} url {action} {rest}".rstrip()
 
 
+BINARY_SCRIPTS = ("bili_view_ad", "yt-auto-request", "Txvideoad", "yt-auto-response", "txsports-ad-clean")
+
+
+def is_binary_script(url):
+    u = url.split("?")[0]
+    base = u.rsplit("/", 1)[-1].replace(".js", "")
+    return base in BINARY_SCRIPTS
+
+
 def to_script(parts, tag=""):
     """QX 的 url script-request-body / script-response-body -> Loon [Script] 行."""
     regex, action, rest = parts
@@ -141,9 +151,50 @@ def to_script(parts, tag=""):
     if not url:
         return None
     line = f"{kind} {regex} script-path={url}, requires-body={requires}"
+    if is_binary_script(url):
+        line += ", binary-body-mode=true"
     if tag:
         line += f", tag={tag}"
     return line
+
+
+
+def parse_task_local(js_path):
+    """从 js 头部 [task_local] 块里抽 cron 行 -> [(cron5, url, tag)]"""
+    import glob
+    out = []
+    try:
+        s = open(js_path, encoding="utf-8").read()
+    except OSError:
+        return out
+    m = re.search(r"^\[task_local\]\s*\n(.*?)(?=^\s*$|^\[|\*/)", s, re.M | re.S)
+    if not m:
+        return out
+    for line in m.group(1).splitlines():
+        line = line.strip()
+        if not line or line.startswith("//"):
+            continue
+        mm = re.match(r"^([\d*/,\-]+ [\d*/,\-]+ [\d*/,\-]+ [\d*/,\-]+ [\d*/,\-]+)\s+(\S+)(.*)$", line)
+        if not mm:
+            continue
+        cron, url, rest = mm.group(1), mm.group(2), mm.group(3)
+        tagm = re.search(r"tag=([^,]+)", rest)
+        tag = tagm.group(1).strip() if tagm else os.path.basename(url.split("?")[0]).replace(".js", "")
+        url = url.rstrip(",")
+        out.append((cron, url, tag))
+    return out
+
+
+def cron_lines_for(plugin_text, root):
+    """若 plugin 引用了某个带 [task_local] 的脚本，返回 Loon cron 行."""
+    lines = []
+    for js in sorted(glob.glob(os.path.join(root, "*.js"))):
+        name = os.path.basename(js)
+        if name not in plugin_text:
+            continue
+        for cron, url, tag in parse_task_local(js):
+            lines.append(f'cron "{cron}" script-path={url}, tag={tag}, enabled=true')
+    return lines
 
 
 def build_plugin(fn, meta, hostname, rules, rewrites, comments):
@@ -189,12 +240,26 @@ def build_plugin(fn, meta, hostname, rules, rewrites, comments):
         out.append("[MitM]")
         out.append("hostname = " + ", ".join(x.strip() for x in hostname.split(",") if x.strip()))
         out.append("")
-    return "\n".join(out).rstrip() + "\n"
+
+    text = "\n".join(out)
+    # 若引用的 js 带 [task_local]，把 cron 行并进 [Script] 区
+    crons = cron_lines_for(text, ROOT_DIR)
+    if crons:
+        if "[Script]" in text:
+            text = text.replace("[Script]\n", "[Script]\n" + "\n".join(crons) + "\n", 1)
+        else:
+            text = text.rstrip() + "\n\n[Script]\n" + "\n".join(crons) + "\n"
+    return text.rstrip() + "\n"
+
+
+ROOT_DIR = "."
 
 
 def main():
+    global ROOT_DIR
     src_dirs = sys.argv[1:-1]
     dst = sys.argv[-1]
+    ROOT_DIR = os.path.abspath(dst.split("/docs/")[0]) if "/docs/" in dst else "."
     os.makedirs(dst, exist_ok=True)
     n = 0
     for d in src_dirs:
