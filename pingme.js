@@ -3,11 +3,11 @@
 @Name：PingMe 每日签到与视频奖励
 @Author：TG@ios929
 [rewrite_local]
-^https:\/\/api\.pingmeapp\.net\/app\/(queryBalanceAndBonus|getProfile|getInviteCode|queryInviteInfo) url script-request-header https://raw.githubusercontent.com/Cxs1125/Qx/refs/heads/main/pingme.js
-^https:\/\/api\.pingmeapp\.net\/app\/getInviteCode url script-response-body https://raw.githubusercontent.com/Cxs1125/Qx/refs/heads/main/pingme.js
+^https:\/\/api\.pingmeapp\.net\/app\/(queryBalanceAndBonus|getProfile|getInviteCode|queryInviteInfo) url script-request-header https://raw.githubusercontent.com/Cxs1125/Loon/refs/heads/main/pingme.js
+^https:\/\/api\.pingmeapp\.net\/app\/getInviteCode url script-response-body https://raw.githubusercontent.com/Cxs1125/Loon/refs/heads/main/pingme.js
 
 [task_local]
-25 8 * * * https://raw.githubusercontent.com/Cxs1125/Qx/refs/heads/main/pingme.js, tag=PingMe签到与5次视频, require-devices=18784FD7C73A, enabled=true
+25 8 * * * https://raw.githubusercontent.com/Cxs1125/Loon/refs/heads/main/pingme.js, tag=PingMe签到与5次视频, require-devices=18784FD7C73A, enabled=true
 
 [MITM]
 hostname = api.pingmeapp.net

@@ -4,7 +4,7 @@
 @Author：Cxs1125
 使用方法：打开重写进软件恢复购买
 [rewrite_local]
-^https:\/\/buy\.itunes\.apple\.com\/verifyReceipt url script-response-body https://raw.githubusercontent.com/Cxs1125/Qx/refs/heads/main/BPZJ.js
+^https:\/\/buy\.itunes\.apple\.com\/verifyReceipt url script-response-body https://raw.githubusercontent.com/Cxs1125/Loon/refs/heads/main/BPZJ.js
 
 
 

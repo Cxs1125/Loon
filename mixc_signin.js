@@ -4,10 +4,10 @@
 @Author：Cxs1125
 
 [rewrite_local]
-^https?:\/\/app\.mixcapp\.com\/mixc\/gateway url script-request-body https://raw.githubusercontent.com/Cxs1125/Qx/refs/heads/main/mixc_signin.js
+^https?:\/\/app\.mixcapp\.com\/mixc\/gateway url script-request-body https://raw.githubusercontent.com/Cxs1125/Loon/refs/heads/main/mixc_signin.js
 
 [task_local]
-1 0 * * * https://raw.githubusercontent.com/Cxs1125/Qx/refs/heads/main/mixc_signin.js, tag=一点万象签到, enabled=true
+1 0 * * * https://raw.githubusercontent.com/Cxs1125/Loon/refs/heads/main/mixc_signin.js, tag=一点万象签到, enabled=true
 
 [MITM]
 hostname = app.mixcapp.com 

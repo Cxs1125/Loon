@@ -3,10 +3,10 @@
 @Name：CalShot 每日打卡
 @Author：Cxs1125
 [rewrite_local]
-^https:\/\/calshotapi\.sdtsdt\.net\/api\/v1\/(check-ins\/statistics|co-builder\/profile) url script-request-header https://raw.githubusercontent.com/Cxs1125/Qx/refs/heads/main/CalShot.js
+^https:\/\/calshotapi\.sdtsdt\.net\/api\/v1\/(check-ins\/statistics|co-builder\/profile) url script-request-header https://raw.githubusercontent.com/Cxs1125/Loon/refs/heads/main/CalShot.js
 
 [task_local]
-1 8 * * * https://raw.githubusercontent.com/Cxs1125/Qx/refs/heads/main/CalShot.js, tag=CalShot每日打卡, enabled=true
+1 8 * * * https://raw.githubusercontent.com/Cxs1125/Loon/refs/heads/main/CalShot.js, tag=CalShot每日打卡, enabled=true
 
 [MITM]
 hostname = calshotapi.sdtsdt.net

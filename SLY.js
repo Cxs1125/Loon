@@ -3,10 +3,10 @@
 @Name：随乐游公众号
 @Author：TG@ios929
 [rewrite_local]
-^https:\/\/m\.suileyoo\.com\/api\/user\/profile url script-request-header https://raw.githubusercontent.com/Cxs1125/Qx/refs/heads/main/SLY.js
+^https:\/\/m\.suileyoo\.com\/api\/user\/profile url script-request-header https://raw.githubusercontent.com/Cxs1125/Loon/refs/heads/main/SLY.js
 
 [task_local]
-1 0 * * * https://raw.githubusercontent.com/Cxs1125/Qx/refs/heads/main/SLY.js, tag=随乐游, enabled=true
+1 0 * * * https://raw.githubusercontent.com/Cxs1125/Loon/refs/heads/main/SLY.js, tag=随乐游, enabled=true
 
 [MITM]
 hostname = m.suileyoo.com

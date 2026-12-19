@@ -3,10 +3,10 @@
 @Name：莱充每日签到与视频分享任务
 @Author：TG@ios929
 [rewrite_local]
-^https:\/\/saas\.laichon\.com\/api\/app\/.* url script-request-header https://raw.githubusercontent.com/Cxs1125/Qx/refs/heads/main/LaiChong.js
+^https:\/\/saas\.laichon\.com\/api\/app\/.* url script-request-header https://raw.githubusercontent.com/Cxs1125/Loon/refs/heads/main/LaiChong.js
 
 [task_local]
-45 8 * * * https://raw.githubusercontent.com/Cxs1125/Qx/refs/heads/main/LaiChong.js, tag=莱充签到视频与分享, require-devices=18784FD7C73A, enabled=true
+45 8 * * * https://raw.githubusercontent.com/Cxs1125/Loon/refs/heads/main/LaiChong.js, tag=莱充签到视频与分享, require-devices=18784FD7C73A, enabled=true
 
 [MITM]
 hostname = saas.laichon.com

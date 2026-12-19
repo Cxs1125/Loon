@@ -3,11 +3,11 @@
 @Name：蔚来签到与惊喜商城
 @Author：TG@ios929
 [rewrite_local]
-^https:\/\/gateway-front-external\.nio\.com\/moat\/2001244\/n\/c\/csd-config\/config url script-request-header https://raw.githubusercontent.com/Cxs1125/Qx/refs/heads/main/NIO.js
-^https:\/\/app\.nio\.com\/n\/c\/award\/v2\/checkin url script-request-header https://raw.githubusercontent.com/Cxs1125/Qx/refs/heads/main/NIO.js
+^https:\/\/gateway-front-external\.nio\.com\/moat\/2001244\/n\/c\/csd-config\/config url script-request-header https://raw.githubusercontent.com/Cxs1125/Loon/refs/heads/main/NIO.js
+^https:\/\/app\.nio\.com\/n\/c\/award\/v2\/checkin url script-request-header https://raw.githubusercontent.com/Cxs1125/Loon/refs/heads/main/NIO.js
 
 [task_local]
-40 8 * * * https://raw.githubusercontent.com/Cxs1125/Qx/refs/heads/main/NIO.js, tag=蔚来签到与惊喜商城, require-devices=18784FD7C73A, enabled=true
+40 8 * * * https://raw.githubusercontent.com/Cxs1125/Loon/refs/heads/main/NIO.js, tag=蔚来签到与惊喜商城, require-devices=18784FD7C73A, enabled=true
 
 [MITM]
 hostname = app.nio.com, gateway-front-external.nio.com

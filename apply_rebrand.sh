@@ -1,5 +1,5 @@
 #!/bin/sh
-# Qx 仓库本地署名的维护脚本（当前仓库: github.com/Cxs1125/Qx，Telegram: t.me/ios929）
+# Qx 仓库本地署名的维护脚本（当前仓库: github.com/Cxs1125/Loon，Telegram: t.me/ios929）
 #
 # 用法：
 #   ./apply_rebrand.sh                          # 仅检查/展示当前状态

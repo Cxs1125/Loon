@@ -4,7 +4,7 @@
 @Author：Cxs1125
 
 [rewrite_local]
-^https://www\.hillnohouse\.com/freev/free_city url script-response-body https://raw.githubusercontent.com/Cxs1125/Qx/refs/heads/main/gyrfalcon_unlock.js
+^https://www\.hillnohouse\.com/freev/free_city url script-response-body https://raw.githubusercontent.com/Cxs1125/Loon/refs/heads/main/gyrfalcon_unlock.js
 
 
 [MITM]

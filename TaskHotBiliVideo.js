@@ -4,7 +4,7 @@
 #!update = 2024-07-07 12:25
 
 [task_local]
-0 18 * * * https://raw.githubusercontent.com/Cxs1125/Qx/main/TaskHotBiliVideo.js, tag=bilibili星榜, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/BiliBili.png, enabled=true
+0 18 * * * https://raw.githubusercontent.com/Cxs1125/Loon/main/TaskHotBiliVideo.js, tag=bilibili星榜, img-url=https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/BiliBili.png, enabled=true
 
 */
 

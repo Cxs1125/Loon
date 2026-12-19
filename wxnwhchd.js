@@ -3,11 +3,11 @@
 @Name：皖小能与芜湖充换电自动签到（自动获取与刷新 CK）
 @Author：TG@ios929
 [rewrite_local]
-^https:\/\/(?:ahzhyy|ahzhyy-xcx)\.ahcce\.com\/(?:api\/+)?recharge-(mini-program\/mt|mobile\/app)\/auth\/(appletLogin|token|appAuth) url script-response-body https://raw.githubusercontent.com/Cxs1125/Qx/refs/heads/main/wxnwhchd.js
-^https:\/\/(?:ahzhyy|ahzhyy-xcx)\.ahcce\.com\/(?:api\/+)?recharge-(mini-program\/mt|mobile\/app)\/ url script-request-header https://raw.githubusercontent.com/Cxs1125/Qx/refs/heads/main/wxnwhchd.js
+^https:\/\/(?:ahzhyy|ahzhyy-xcx)\.ahcce\.com\/(?:api\/+)?recharge-(mini-program\/mt|mobile\/app)\/auth\/(appletLogin|token|appAuth) url script-response-body https://raw.githubusercontent.com/Cxs1125/Loon/refs/heads/main/wxnwhchd.js
+^https:\/\/(?:ahzhyy|ahzhyy-xcx)\.ahcce\.com\/(?:api\/+)?recharge-(mini-program\/mt|mobile\/app)\/ url script-request-header https://raw.githubusercontent.com/Cxs1125/Loon/refs/heads/main/wxnwhchd.js
 
 [task_local]
-35 8 * * * https://raw.githubusercontent.com/Cxs1125/Qx/refs/heads/main/wxnwhchd.js, tag=皖小能与芜湖充换电每日签到, require-devices=18784FD7C73A, enabled=true
+35 8 * * * https://raw.githubusercontent.com/Cxs1125/Loon/refs/heads/main/wxnwhchd.js, tag=皖小能与芜湖充换电每日签到, require-devices=18784FD7C73A, enabled=true
 
 [MITM]
 hostname = ahzhyy-xcx.ahcce.com, ahzhyy.ahcce.com

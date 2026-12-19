@@ -5,10 +5,10 @@
 @Version：2.0.1
 @使用：进入 QQ 音乐金币签到页更新本机登录状态。任务需在客户端完成，只领取已可领的奖励。每轮启动和每次签到、领奖、抽奖前等待 2 秒。
 [rewrite_local]
-^https:\/\/u6\.y\.qq\.com\/cgi-bin\/musics\.fcg\?(?:[^&]*&)*_webcgikey=GetSignInSummary(?:_[A-Za-z0-9_]+)?(?:&|$) url script-request-body https://raw.githubusercontent.com/Cxs1125/Qx/refs/heads/main/qqmusic.js?v=2.0.1
+^https:\/\/u6\.y\.qq\.com\/cgi-bin\/musics\.fcg\?(?:[^&]*&)*_webcgikey=GetSignInSummary(?:_[A-Za-z0-9_]+)?(?:&|$) url script-request-body https://raw.githubusercontent.com/Cxs1125/Loon/refs/heads/main/qqmusic.js?v=2.0.1
 
 [task_local]
-0,5,10,15,20,25,30,35,40,45,50,55 * * * * https://raw.githubusercontent.com/Cxs1125/Qx/refs/heads/main/qqmusic.js?v=2.0.1, tag=QQ音乐全部任务, enabled=true
+0,5,10,15,20,25,30,35,40,45,50,55 * * * * https://raw.githubusercontent.com/Cxs1125/Loon/refs/heads/main/qqmusic.js?v=2.0.1, tag=QQ音乐全部任务, enabled=true
 
 [mitm]
 hostname = u6.y.qq.com

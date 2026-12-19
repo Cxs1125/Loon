@@ -6,9 +6,9 @@
 
 签到打卡 · 去广告净化 · 会员解锁 · 视频增强
 
-[![Stars](https://img.shields.io/github/stars/Cxs1125/Qx?style=flat-square)](https://github.com/Cxs1125/Qx/stargazers)
-[![Forks](https://img.shields.io/github/forks/Cxs1125/Qx?style=flat-square)](https://github.com/Cxs1125/Qx/network/members)
-[![Last Commit](https://img.shields.io/github/last-commit/Cxs1125/Qx?style=flat-square&label=last%20commit)](https://github.com/Cxs1125/Qx/commits/main)
+[![Stars](https://img.shields.io/github/stars/Cxs1125/Loon?style=flat-square)](https://github.com/Cxs1125/Loon/stargazers)
+[![Forks](https://img.shields.io/github/forks/Cxs1125/Loon?style=flat-square)](https://github.com/Cxs1125/Loon/network/members)
+[![Last Commit](https://img.shields.io/github/last-commit/Cxs1125/Loon?style=flat-square&label=last%20commit)](https://github.com/Cxs1125/Loon/commits/main)
 [![License](https://img.shields.io/badge/license-Personal%20Use-lightgrey?style=flat-square)](#说明)
 
 [使用方式](#使用方式) · [脚本目录](#脚本目录) · [近期更新](#近期更新) · [常见问题](#常见问题)
@@ -23,7 +23,7 @@
 
 规则以实际使用为目标持续维护。脚本文件头部通常自带 `[rewrite_local]`、`[task_local]`、`[mitm]` 说明，既可以直接复制使用，也可以作为远程资源引入。
 
-⚡ **在线一键导入**：<https://Cxs1125.github.io/Qx/> —— 选规则点「一键导入 QX」即可自动添加远程重写与 MITM；带定时任务的脚本会自动复制任务行。
+⚡ **在线一键导入**：<https://Cxs1125.github.io/Loon/> —— 选规则点「一键导入 QX」即可自动添加远程重写与 MITM；带定时任务的脚本会自动复制任务行。
 
 ## 使用方式
 
@@ -36,10 +36,10 @@
 
 ```ini
 [rewrite_remote]
-https://raw.githubusercontent.com/Cxs1125/Qx/main/TxvideoAD.snippet, tag=腾讯视频净化, enabled=true
+https://raw.githubusercontent.com/Cxs1125/Loon/main/TxvideoAD.snippet, tag=腾讯视频净化, enabled=true
 
 [task_local]
-40 8 * * * https://raw.githubusercontent.com/Cxs1125/Qx/main/NIO.js, tag=蔚来签到与惊喜商城, enabled=true
+40 8 * * * https://raw.githubusercontent.com/Cxs1125/Loon/main/NIO.js, tag=蔚来签到与惊喜商城, enabled=true
 ```
 
 > 部分脚本依赖抓取登录态，首次使用请先完成一次手动访问；App 升级后接口可能变化，失效时以最新抓包结果为准。
@@ -125,10 +125,10 @@ https://raw.githubusercontent.com/Cxs1125/Qx/main/TxvideoAD.snippet, tag=腾讯�
 
 ## 近期更新
 
-- `2026-12-19` 新增 [拼多多打卡](pdddk.js) · [重写](docs/qx/pdddk.snippet) · [鲸屿导入](https://Cxs1125.github.io/Qx/?v=1.0.0#rule/pdddk)：每日自动打卡，进入百亿补贴会员打卡页一次自动获取或刷新 CK。
+- `2026-12-19` 新增 [拼多多打卡](pdddk.js) · [重写](docs/qx/pdddk.snippet) · [鲸屿导入](https://Cxs1125.github.io/Loon/?v=1.0.0#rule/pdddk)：每日自动打卡，进入百亿补贴会员打卡页一次自动获取或刷新 CK。
 - `2026-12-19` 新增 [cmcc-ad-clean.snippet](cmcc-ad-clean.snippet) 与 [cmcc-ad-clean.js](cmcc-ad-clean.js)，中国移动 App 净化：去除开屏广告、首页弹窗与悬浮广告、推荐区块，精简底部导航与我的页，清除红点角标、推送、Toast 与搜索热词
-- `2026-12-19` 更新 [QQ 音乐 2.0.1](qqmusic.js) · [重写](docs/qx/qqmusic.snippet) · [鲸屿导入](https://Cxs1125.github.io/Qx/?v=2.0.1#rule/qqmusic)：移除引发 `100002` 的两组无效活动查询。累计视频进度缺失时显示「未知」，不再当作 0；保留 2 秒间隔。
-- `2026-12-19` 更新 [QQ 音乐 2.0.0](qqmusic.js) · [重写](docs/qx/qqmusic.snippet) · [鲸屿导入](https://Cxs1125.github.io/Qx/#rule/qqmusic)：每轮启动和每次签到、领奖、抽奖前等待 2 秒。只领可领取的奖励，未达标不再报错；同轮去重，累计视频合并展示。旧用户请同时更新重写与定时任务地址，勿重复添加。
+- `2026-12-19` 更新 [QQ 音乐 2.0.1](qqmusic.js) · [重写](docs/qx/qqmusic.snippet) · [鲸屿导入](https://Cxs1125.github.io/Loon/?v=2.0.1#rule/qqmusic)：移除引发 `100002` 的两组无效活动查询。累计视频进度缺失时显示「未知」，不再当作 0；保留 2 秒间隔。
+- `2026-12-19` 更新 [QQ 音乐 2.0.0](qqmusic.js) · [重写](docs/qx/qqmusic.snippet) · [鲸屿导入](https://Cxs1125.github.io/Loon/#rule/qqmusic)：每轮启动和每次签到、领奖、抽奖前等待 2 秒。只领可领取的奖励，未达标不再报错；同轮去重，累计视频合并展示。旧用户请同时更新重写与定时任务地址，勿重复添加。
 - `2026-12-18` 更新 [XClean.js](XClean.js) 至 1.3.0，X 自动翻译恢复：无原生翻译按钮的帖子复用当前页面请求头调用官方 Grok 翻译，译文显示在原文下方（仅内存复用，只发往 X 官方接口）
 - `2026-12-18` 新增 [XClean.snippet](XClean.snippet) 与 [XClean.js](XClean.js)，X 网页版去广告与自动翻译：净化广告、复读水评、引流、币圈与高仿账号，外文帖优先点按官方翻译按钮
 - `2026-12-18` 修复 [wxnwhchd.js](wxnwhchd.js)，适配皖小能 / 芜湖充换电新接口域名与路径
@@ -149,8 +149,8 @@ https://raw.githubusercontent.com/Cxs1125/Qx/main/TxvideoAD.snippet, tag=腾讯�
 将 `<文件名>` 替换为上表中的实际文件名：
 
 ```text
-https://raw.githubusercontent.com/Cxs1125/Qx/main/CalShot.js
-https://raw.githubusercontent.com/Cxs1125/Qx/main/TxvideoAD.snippet
+https://raw.githubusercontent.com/Cxs1125/Loon/main/CalShot.js
+https://raw.githubusercontent.com/Cxs1125/Loon/main/TxvideoAD.snippet
 ```
 
 ## 常见问题
