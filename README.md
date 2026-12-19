@@ -1,6 +1,6 @@
 <div align="center">
 
-# Cxs1125 / Qx
+# Cxs1125 / Loon
 
 **Quantumult X 脚本与重写规则合集**
 
