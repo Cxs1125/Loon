@@ -1,0 +1,13 @@
+#!name = 悦马星空 签到
+#!author = TG@ios929
+#!update = 2026-12-21
+
+[Script]
+cron "30 8 * * *" script-path=https://raw.githubusercontent.com/Cxs1125/Loon/refs/heads/main/ymxk.js?v=1.0.0, tag=悦马星空签到, enabled=true
+http-request ^https:\/\/appapi\.changan-mazda\.com\.cn\/ script-path=https://raw.githubusercontent.com/Cxs1125/Loon/refs/heads/main/ymxk.js?v=1.0.0, requires-body=false, tag=悦马星空 签到
+http-response ^https:\/\/appapi\.changan-mazda\.com\.cn\/api-auth\/oauth\/mobile\/mobileLogin(?:V2)? script-path=https://raw.githubusercontent.com/Cxs1125/Loon/refs/heads/main/ymxk.js?v=1.0.0, requires-body=true, tag=悦马星空 签到
+http-response ^https:\/\/appapi\.changan-mazda\.com\.cn\/api-auth\/oauth\/current\/user script-path=https://raw.githubusercontent.com/Cxs1125/Loon/refs/heads/main/ymxk.js?v=1.0.0, requires-body=true, tag=悦马星空 签到
+http-response ^https:\/\/appapi\.changan-mazda\.com\.cn\/api-user\/user\/usernameForWxV2 script-path=https://raw.githubusercontent.com/Cxs1125/Loon/refs/heads/main/ymxk.js?v=1.0.0, requires-body=true, tag=悦马星空 签到
+
+[MitM]
+hostname = appapi.changan-mazda.com.cn

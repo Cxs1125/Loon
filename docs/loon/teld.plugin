@@ -1,0 +1,10 @@
+#!name = 特来电签到
+#!author = TG@ios929
+#!update = 2026-12-24
+
+[Script]
+cron "25 8 * * *" script-path=https://raw.githubusercontent.com/Cxs1125/Loon/refs/heads/main/teld.js?v=1.0.0, tag=特来电签到与CK刷新, enabled=true
+http-request ^https:\/\/sgi\.teld\.(?:cn|cc)\/api\/[Ii]nvoke script-path=https://raw.githubusercontent.com/Cxs1125/Loon/refs/heads/main/teld.js?v=1.0.0, requires-body=false, tag=特来电签到
+
+[MitM]
+hostname = sgi.teld.cn, sgi.teld.cc

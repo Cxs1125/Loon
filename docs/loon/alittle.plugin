@@ -1,0 +1,10 @@
+#!name = 一点点奶茶签到
+#!author = TG@ios929
+#!update = 2026-12-24
+
+[Script]
+cron "38 8 * * *" script-path=https://raw.githubusercontent.com/Cxs1125/Loon/refs/heads/main/alittle_sign.js?v=1.0.0, tag=一点点奶茶签到, enabled=true
+http-request ^https:\/\/crmapi\.alittle-group\.cn\/ script-path=https://raw.githubusercontent.com/Cxs1125/Loon/refs/heads/main/alittle_sign.js?v=1.0.0, requires-body=false, tag=一点点奶茶签到
+
+[MitM]
+hostname = crmapi.alittle-group.cn

@@ -68,7 +68,14 @@ https://raw.githubusercontent.com/Cxs1125/Loon/main/NIO.js
 | 星星充电 | [XXCD.js](XXCD.js) | 星积分每日签到、自动领取任务与奖励，自动获取与刷新 CK |
 | 芜优停车 | [wytc.js](wytc.js) | 芜优停车小程序每日签到与积分任务，自动获取与刷新 CK |
 | 老娘舅中式快餐 | [laoniangjiu.js](laoniangjiu.js) | 小程序每日签到与积分商城查询，自动获取 CK |
-| 拼多多 | [pdddk.js](pdddk.js) · [插件](docs/loon/pdddk.plugin) | 每日打卡，自动获取与刷新 CK |
+| 拼多多 | [pdddk.js](pdddk.js) · [重写](docs/loon/pdddk.plugin) | 每日打卡与消费券自动点亮，自动获取与刷新 CK |
+| 美的服务 | [midea.js](midea.js) · [重写](docs/loon/midea.plugin) | 美的服务小程序每日签到，自动获取与刷新 CK |
+| 悦马星空 | [ymxk.js](ymxk.js) · [重写](docs/loon/ymxk.plugin) | 悦马星空（长安马自达）小程序签到，自动获取与刷新 CK |
+| T3 打车 | [t3.js](t3.js) · [重写](docs/loon/t3cx.plugin) | T3 打车小程序每日签到、领取与完成任务、领奖，自动获取与刷新 CK，提示福气余额与可兑商品 |
+| 中国移动 | [cmcc_sign.js](cmcc_sign.js) · [重写](docs/loon/cmcc-sign.plugin) | 中国移动 App 签到有礼：每日先用已保存 CK 签到，CK 失效才刷新并重试，自动领取累计任务奖励 |
+| 特来电 | [teld.js](teld.js) · [重写](docs/loon/teld.plugin) | 特来电小程序每日签到，自动获取与刷新 CK（20 分钟访问令牌自动续期）；只签已在小程序开始打卡的奖品，未开始时通知可选奖品 |
+| 一点点奶茶签到 | [alittle_sign.js](alittle_sign.js) · [重写](docs/loon/alittle.plugin) | 小程序每日签到与连签天数奖励核对、自动补签（默认开启）、订阅保持50积分领取与分享积分任务（周上限100积分），自动获取并刷新 CK |
+| 茉莉奶白 | [mlnb.js](mlnb.js) · [重写](docs/loon/mlnb.plugin) | 茉莉奶白小程序每日签到，天数阶梯奖励自动发放并核对进度，活动 ID 按月自动更新，自动获取与刷新 CK（打开小程序一次即可获取） |
 | B 站星榜 | [TaskHotBiliVideo.js](TaskHotBiliVideo.js) | 定时获取 B 站星榜全网热播 |
 
 ### 去广告与页面净化
@@ -82,7 +89,7 @@ https://raw.githubusercontent.com/Cxs1125/Loon/main/NIO.js
 | 哔哩哔哩 | [bili_view_ad_rewrite.plugin](docs/loon/bili_view_ad_rewrite.plugin) · [bili_view_ad.js](bili_view_ad.js) | gRPC 数据包净化：推荐、搜索、热门、关注页广告与会员推广 |
 | YouTube | [Youtube.plugin](docs/loon/Youtube.plugin) · [yt-auto-header.js](yt-auto-header.js) · [yt-auto-request.js](yt-auto-request.js) · [yt-auto-response.js](yt-auto-response.js) | 去广告、自动最高画质、Shorts 与首页推荐过滤、原生简体字幕与独立翻译 |
 | 瓜子影视 | [TilingSales_ad_remove.plugin](docs/loon/TilingSales_ad_remove.plugin) · [TilingSales_getNav.js](TilingSales_getNav.js) | 开屏、弹窗、横幅、播放前广告净化，导航与播放接口处理 |
-| 黑料不打烊 | [hlwxx_remove_ads.plugin](docs/loon/hlwxx_remove_ads.plugin) · [hlwxx_remove_ads.js](hlwxx_remove_ads.js) | 网页与播放器广告净化 |
+| 黑料不打烊 | [hlwxx_remove_ads.plugin](docs/loon/hlwxx_remove_ads.plugin) · [hlwxx_remove_ads.js](hlwxx_remove_ads.js) | 网页净化：SSP/PGX 广告、底部与首页弹窗、双旦右下角悬浮与弹窗、添加到主屏幕横幅、播放器前后贴与暂停广告、底部 FAQ 与官方入口文案、文章页官网入口推荐块 |
 
 #### 购物与生活
 
@@ -127,10 +134,27 @@ https://raw.githubusercontent.com/Cxs1125/Loon/main/NIO.js
 
 ## 近期更新
 
-- `2026-12-19` 新增 [拼多多打卡](pdddk.js) · [插件](docs/loon/pdddk.plugin) · [鲸屿导入](https://Cxs1125.github.io/Loon/?v=1.0.0#rule/pdddk)：每日自动打卡，进入百亿补贴会员打卡页一次自动获取或刷新 CK。
+- `2026-12-25` 新增 [茉莉奶白](mlnb.js) v1.0.0 · [重写](docs/loon/mlnb.plugin) · [鲸屿导入](https://Cxs1125.github.io/Loon/?v=1.0.0#rule/mlnb)：茉莉奶白小程序每日自动签到，天数阶梯奖励随签到由服务端自动发放并核对「今日已领」与下一档进度；活动 ID 从个人中心配置按月自动获取，跨月轮换不失效；自动捕获登录态并定时校验 CK、发现新 token 自动切换（打开茉莉奶白小程序一次即可自动获取或恢复 CK）。
+- `2026-12-24` 更新 [黑料不打烊净化](docs/loon/hlwxx_remove_ads.plugin) 至 v2.2.0 · [脚本](hlwxx_remove_ads.js) · [鲸屿导入](https://Cxs1125.github.io/Loon/?v=2.2.0#rule/heiliao)：新增清除首页底部「常见问题」FAQ 与「官方入口」文案块，去除右下角双旦活动礼盒浮标（`.sd-float`）及配套弹窗（`/api/shuangdan/config` 返回 `on:false` 关闭活动开关），清除文章页入口推荐引用块、「完整精彩内容尽在APP / 分享给朋友」按钮条、底部「官方公告」大卡片与 APP 下载推广小段。
+- `2026-12-24` 新增 [一点点奶茶签到](alittle_sign.js) v1.0.0 · [重写](docs/loon/alittle.plugin) · [鲸屿导入](https://Cxs1125.github.io/Loon/?v=1.0.0#rule/alittle)：小程序每日签到与连签天数奖励核对、自动补签（默认开启，仅消耗已有补签次数、不自动下单）、订阅保持 50 积分自动领取、分享积分任务自动完成并领奖（周上限 100 积分）；自动捕获并用 openid+unionid 自动刷新 token（无需 wx.login code，先在「1点点 alittleTea+」小程序我的/签到页打开一次完成凭证捕获）。
+- `2026-12-24` 新增 [特来电签到](teld.js) · [重写](docs/loon/teld.plugin) · [鲸屿导入](https://Cxs1125.github.io/Loon/?v=1.0.0#rule/teld)：特来电小程序每日签到，自动获取并刷新登录态（20 分钟访问令牌自动续期）；只签当前已开始的打卡挑战，未开始挑战时通知可选奖品，不自动加入（先在特来电小程序「我的 → 签到」选择奖品开始打卡，并进入签到页一次完成凭证捕获）。
+- `2026-12-23` 更新 [中国移动签到](cmcc_sign.js) v1.0.1 · [重写](docs/loon/cmcc-sign.plugin) · [鲸屿导入](https://Cxs1125.github.io/Loon/?v=1.0.1#rule/cmcc-sign)：改为每日先用已保存的活动 CK 直接查询并签到，只有查询/签到判定 CK 失效时才刷新 CK 并重试一次，避免每天都走 appTokenLogin/autoLogin 触发风控；签到成功后会同步更新活动会话 Cookie。
+- `2026-12-23` 回退 [Youtube.plugin](docs/loon/Youtube.plugin) 与 [yt-auto-response.js](yt-auto-response.js) 至 `2026-12-16` 稳定版：撤销字幕翻译 1.1.0 / 1.2.0 改动与 `yt-caption-worker.js`，移除「YouTube字幕后台翻译」定时任务，恢复原有原生简体字幕与独立翻译行为。
+- `2026-12-23` 新增 [中国移动签到](cmcc_sign.js) · [重写](docs/loon/cmcc-sign.plugin) · [鲸屿导入](https://Cxs1125.github.io/Loon/?v=1.0.0#rule/cmcc-sign)：中国移动 App 签到有礼每日自动签到并领取累计任务奖励，自动获取与刷新 App CK（打开中国移动 App → 我的 → 签到有礼 进入签到页一次即可捕获）
+- `2026-12-22` 更新 [黑料不打烊净化](docs/loon/hlwxx_remove_ads.plugin) 至 v2.1.0 · [脚本](hlwxx_remove_ads.js) · [鲸屿导入](https://Cxs1125.github.io/Loon/?v=2.1.0#rule/heiliao)：清空播放器内嵌 `config` 里的 `pre_ads` / `post_ads` / `pause_ads`（去掉播放前贴片倒计时与暂停广告），去掉 SSP 播放器前贴插槽 `btnads_26`，线路、预览图和弹幕设置保留。
+- `2026-12-22` 更新 [黑料不打烊净化](docs/loon/hlwxx_remove_ads.plugin) 至 v2.0.1 · [脚本](hlwxx_remove_ads.js) · [鲸屿导入](https://Cxs1125.github.io/Loon/?v=2.0.1#rule/heiliao)：一并隐藏主屏幕底部「添加到主屏幕」横幅及其引导遮罩（`.addbox` / `.add-to-desktop-overlay`）。
+- `2026-12-22` 更新 [黑料不打烊净化](docs/loon/hlwxx_remove_ads.plugin) · [脚本](hlwxx_remove_ads.js) · [鲸屿导入](https://Cxs1125.github.io/Loon/?v=2.0.0#rule/heiliao)：适配 heiliao.com 2026-12 改版。新版广告走 SSP 广告层（`api/ssp/config` + `ad-sdk`）与 PGX 广告池（`html/pgx-feed.json`），旧脚本只认旧版 class 因此失效。现在直接关闭 SSP 配置、清空 PGX 广告池、关闭底部弹窗 `html/popup-feed.json` 与首页广告弹窗开关，并隐藏信息流/详情页广告位、悬浮轮播与弹窗壳，同时屏蔽广告 SDK 与统计埋点。
+- `2026-12-22` 更新 [PingMe](pingme.js) 与 [WeTalk](wetalk.js) 至 1.0.1 · [PingMe 重写](docs/loon/pingme.plugin) · [WeTalk 重写](docs/loon/wetalk.plugin)：修复未配置作者本机策略组时签到请求全部超时（`Attempt to connect to host timed out`）的问题，改用 QX 默认路由，服务器返回 100008 时仍自动回退直连；网络失败不再误提示更新 CK；同一账号重复捕获 CK 改为静默保存。
+- `2026-12-22` 更新 [美的服务签到](midea.js) v1.0.2 · [重写](docs/loon/midea.plugin) · [鲸屿导入](https://Cxs1125.github.io/Loon/?v=1.0.2#rule/midea)：修复把今日 signStatus=1（今天待签）误判为已签到、从不发送签到请求的问题（只有 3 表示已签到）；签到后复查积分与签到天数，通知显示本次获得的积分。
+- `2026-12-22` 新增 [T3 打车签到与福气任务](t3.js) · [重写](docs/loon/t3cx.plugin) · [鲸屿导入](https://Cxs1125.github.io/Loon/?v=1.0.0#rule/t3cx)：T3 打车小程序每日签到、领取与完成任务、领奖，自动获取与刷新 CK；结束后提示当前福气余额与可兑换商品（自动完成分享、浏览、关注公众号、开启推送与足迹任务）。
+- `2026-12-21` 更新 [拼多多打卡](pdddk.js) v1.2.0 · [重写](docs/loon/pdddk.plugin) · [鲸屿导入](https://Cxs1125.github.io/Loon/?v=1.2.0#rule/pdddk)：消费券自动点亮修复：接口补上 ETag 设备头（缺失会被判「设备限制 99」），只从消费券页捕获入口参数，打开过百亿补贴页即可自动获取；未返回点亮模块或缺少参数时会明确通知。
+- `2026-12-21` 新增 [悦马星空](ymxk.js) · [重写](docs/loon/ymxk.plugin) · [鲸屿导入](https://Cxs1125.github.io/Loon/?v=1.0.0#rule/ymxk)：悦马星空（长安马自达）小程序每日签到，自动获取 CK 并在失效时自动刷新。
+- `2026-12-20` 更新 [美的服务签到](midea.js) · [重写](docs/loon/midea.plugin) · [鲸屿导入](https://Cxs1125.github.io/Loon/?v=1.0.1#rule/midea) 至 1.0.1：移除 CK 到期提醒，CK 更新改为静默捕获；签到前自动尝试用可用刷新凭证续期。
+- `2026-12-20` 新增 [美的服务签到](midea.js) · [重写](docs/loon/midea.plugin) · [鲸屿导入](https://Cxs1125.github.io/Loon/?v=1.0.0#rule/midea)：美的服务小程序每日自动签到，进入会员中心一次自动获取或刷新 CK。
+- `2026-12-19` 新增 [拼多多打卡](pdddk.js) · [重写](docs/loon/pdddk.plugin) · [鲸屿导入](https://Cxs1125.github.io/Loon/?v=1.0.0#rule/pdddk)：每日自动打卡，进入百亿补贴会员打卡页一次自动获取或刷新 CK。
 - `2026-12-19` 新增 [cmcc-ad-clean.plugin](docs/loon/cmcc-ad-clean.plugin) 与 [cmcc-ad-clean.js](cmcc-ad-clean.js)，中国移动 App 净化：去除开屏广告、首页弹窗与悬浮广告、推荐区块，精简底部导航与我的页，清除红点角标、推送、Toast 与搜索热词
-- `2026-12-19` 更新 [QQ 音乐 2.0.1](qqmusic.js) · [插件](docs/loon/qqmusic.plugin) · [鲸屿导入](https://Cxs1125.github.io/Loon/?v=2.0.1#rule/qqmusic)：移除引发 `100002` 的两组无效活动查询。累计视频进度缺失时显示「未知」，不再当作 0；保留 2 秒间隔。
-- `2026-12-19` 更新 [QQ 音乐 2.0.0](qqmusic.js) · [插件](docs/loon/qqmusic.plugin) · [鲸屿导入](https://Cxs1125.github.io/Loon/#rule/qqmusic)：每轮启动和每次签到、领奖、抽奖前等待 2 秒。只领可领取的奖励，未达标不再报错；同轮去重，累计视频合并展示。旧用户请同时更新重写与定时任务地址，勿重复添加。
+- `2026-12-19` 更新 [QQ 音乐 2.0.1](qqmusic.js) · [重写](docs/loon/qqmusic.plugin) · [鲸屿导入](https://Cxs1125.github.io/Loon/?v=2.0.1#rule/qqmusic)：移除引发 `100002` 的两组无效活动查询。累计视频进度缺失时显示「未知」，不再当作 0；保留 2 秒间隔。
+- `2026-12-19` 更新 [QQ 音乐 2.0.0](qqmusic.js) · [重写](docs/loon/qqmusic.plugin) · [鲸屿导入](https://Cxs1125.github.io/Loon/#rule/qqmusic)：每轮启动和每次签到、领奖、抽奖前等待 2 秒。只领可领取的奖励，未达标不再报错；同轮去重，累计视频合并展示。旧用户请同时更新重写与定时任务地址，勿重复添加。
 - `2026-12-18` 更新 [XClean.js](XClean.js) 至 1.3.0，X 自动翻译恢复：无原生翻译按钮的帖子复用当前页面请求头调用官方 Grok 翻译，译文显示在原文下方（仅内存复用，只发往 X 官方接口）
 - `2026-12-18` 新增 [XClean.plugin](docs/loon/XClean.plugin) 与 [XClean.js](XClean.js)，X 网页版去广告与自动翻译：净化广告、复读水评、引流、币圈与高仿账号，外文帖优先点按官方翻译按钮
 - `2026-12-18` 修复 [wxnwhchd.js](wxnwhchd.js)，适配皖小能 / 芜湖充换电新接口域名与路径
@@ -152,7 +176,7 @@ https://raw.githubusercontent.com/Cxs1125/Loon/main/NIO.js
 
 ```text
 https://raw.githubusercontent.com/Cxs1125/Loon/main/CalShot.js
-https://raw.githubusercontent.com/Cxs1125/Loon/main/TxvideoAD.plugin
+https://raw.githubusercontent.com/Cxs1125/Loon/main/docs/loon/TxvideoAD.plugin
 ```
 
 ## 常见问题
